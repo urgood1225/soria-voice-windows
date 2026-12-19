@@ -2,7 +2,10 @@
 
 **이름을 부르면 그 이름에 연결한 단축키를 보냅니다.** 소리아는 Windows에서 무료로 쓸 수 있는 음성 호출 도우미입니다. 한 번에 최대 10개의 호출어를 등록할 수 있습니다.
 
-[**Windows 11 x64 설치 파일 받기**](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.15/Soria-Voice-1.0.15-Windows-x64.msi)　·　[ZIP 받기](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.15/Soria-Voice-1.0.15-Windows-x64.zip)　·　[버전별 다운로드와 SHA-256](https://github.com/urgood1225/soria-voice-windows/releases/latest)
+[**Windows 11 x64 설치 파일 받기**](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.16/Soria-Voice-1.0.16-Windows-x64.msi)　·　[ZIP 받기](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.16/Soria-Voice-1.0.16-Windows-x64.zip)　·　[버전별 다운로드와 SHA-256](https://github.com/urgood1225/soria-voice-windows/releases/latest)
+
+> **1.0.16 업데이트 안내**  
+> 1.0.15에서 추가한 호출어가 화면에만 보이고 저장되지 않던 문제를 고쳤습니다. 트레이에서 소리아를 완전히 종료하고 같은 배포 형식으로 업데이트하세요. 빠진 이름은 **＋ 호출어 추가**로 한 번 다시 등록한 뒤, **설정 저장**을 눌러 저장된 개수를 확인하세요.
 
 ## 이렇게 써 보세요
 
@@ -35,7 +38,9 @@
 
 ## English
 
-Soria Voice is a free Windows 11 x64 wake-phrase helper. It sends one configured shortcut for each of up to ten names. Install the [MSI](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.15/Soria-Voice-1.0.15-Windows-x64.msi) for your Windows account or extract the entire [ZIP](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.15/Soria-Voice-1.0.15-Windows-x64.zip) and open `Soria\Soria.exe`. These builds are unsigned. See the [release notes](https://github.com/urgood1225/soria-voice-windows/releases/latest) for checksums.
+**Update to 1.0.16** to fix additional phrases being displayed but left out when settings were saved. Exit Soria from the tray and update the same edition. Add any missing phrases again, save and check the count.
+
+Soria Voice is a free Windows 11 x64 wake-phrase helper. It sends one configured shortcut for each of up to ten names. Install the [MSI](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.16/Soria-Voice-1.0.16-Windows-x64.msi) for your Windows account or extract the entire [ZIP](https://github.com/urgood1225/soria-voice-windows/releases/download/v1.0.16/Soria-Voice-1.0.16-Windows-x64.zip) and open `Soria\Soria.exe`. These builds are unsigned. See the [release notes](https://github.com/urgood1225/soria-voice-windows/releases/latest) for checksums.
 
 Sign in to the official Windows app (`OpenAI.Codex` package) and test its shortcuts first. Stop listening in Soria, choose **General → Wake phrases and shortcuts → + Add phrase**, type the shortcut as text, then save. Try **Amy** with `Ctrl+Shift+1` and **Sky** with `Ctrl+Shift+Space` if those are your configured shortcuts. Choose your recognition language and microphone, confirm consent, start listening and say the name first.
 
